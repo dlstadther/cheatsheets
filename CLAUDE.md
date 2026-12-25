@@ -2,6 +2,15 @@
 
 This file provides instructions and context for AI coding agents working on this project.
 
+## Pull requests
+
+- Write the PR title as a [Conventional Commit](https://www.conventionalcommits.org), for example
+  `docs(git): add rebase commands`. The squash commit takes the PR title.
+- Write the PR description with the
+  [shared template](https://github.com/dlstadther/.github/blob/main/.github/PULL_REQUEST_TEMPLATE.md). Put text in
+  each section. Keep each section brief, but do not lose the meaning or the intent.
+- The `pr-check / format` check enforces both rules.
+
 <!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:ca08a54f -->
 ## Beads Issue Tracker
 
