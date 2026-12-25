@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -11,6 +13,8 @@
         <link rel="canonical" href="https://dlstadther.github.io/git/">
       
       
+      
+      
         <link rel="prev" href="../docker/">
       
       
@@ -21,7 +25,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="zensical-0.0.32">
+      <meta name="generator" content="zensical-0.1.8">
     
     
       
@@ -32,12 +36,13 @@
       
         
       
-      <link rel="stylesheet" href="../assets/stylesheets/modern/main.53a7feaf.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.537d608f.min.css">
       
         
           
         
-        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.dfe2e883.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
       
       
 
@@ -51,12 +56,12 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -77,14 +82,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#git" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -100,12 +102,13 @@
     <a href="./.." title="Cheatsheets" class="md-header__button md-logo" aria-label="Cheatsheets" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+    <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -130,7 +133,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="deep-purple"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="deep-purple"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
     
   
 </form>
@@ -143,9 +146,10 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+        <label class="md-header__button md-icon" for="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
         <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
   <button type="button" class="md-search__button">
@@ -159,7 +163,7 @@
         <a href="https://github.com/dlstadther/cheatsheets" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -195,7 +199,7 @@
     <a href="./.." title="Cheatsheets" class="md-nav__button md-logo" aria-label="Cheatsheets" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
     Cheatsheets
@@ -205,7 +209,7 @@
       <a href="https://github.com/dlstadther/cheatsheets" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -229,8 +233,7 @@
   <span class="md-ellipsis">
     
   
-    Cheatsheets
-  
+  Cheatsheets
 
     
   </span>
@@ -256,8 +259,7 @@
   <span class="md-ellipsis">
     
   
-    Docker
-  
+  Docker
 
     
   </span>
@@ -292,8 +294,7 @@
   <span class="md-ellipsis">
     
   
-    Git
-  
+  Git
 
     
   </span>
@@ -310,8 +311,7 @@
   <span class="md-ellipsis">
     
   
-    Git
-  
+  Git
 
     
   </span>
@@ -339,9 +339,9 @@
         <li class="md-nav__item">
   <a href="#terminology" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Terminology
-      
+      </span>
     </span>
   </a>
   
@@ -350,9 +350,9 @@
         <li class="md-nav__item">
   <a href="#commands" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Commands
-      
+      </span>
     </span>
   </a>
   
@@ -362,9 +362,9 @@
           <li class="md-nav__item">
   <a href="#set-up-ssh-key-for-use-with-ssh-git-auth" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Set up ssh key for use with ssh git auth
-      
+      </span>
     </span>
   </a>
   
@@ -373,9 +373,9 @@
           <li class="md-nav__item">
   <a href="#start-a-new-local-repo" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Start a new local repo
-      
+      </span>
     </span>
   </a>
   
@@ -384,9 +384,9 @@
           <li class="md-nav__item">
   <a href="#pull-remote-repo-to-local-for-the-first-time" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Pull Remote Repo to Local (for the first time)
-      
+      </span>
     </span>
   </a>
   
@@ -395,9 +395,9 @@
           <li class="md-nav__item">
   <a href="#update-local-references-to-remotes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Update local references to remotes
-      
+      </span>
     </span>
   </a>
   
@@ -406,9 +406,9 @@
           <li class="md-nav__item">
   <a href="#start-new-branch" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Start new branch
-      
+      </span>
     </span>
   </a>
   
@@ -417,9 +417,9 @@
           <li class="md-nav__item">
   <a href="#view-all-locally-tracked-branches" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         View all locally tracked branches
-      
+      </span>
     </span>
   </a>
   
@@ -428,9 +428,9 @@
           <li class="md-nav__item">
   <a href="#change-branches" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Change branches
-      
+      </span>
     </span>
   </a>
   
@@ -439,9 +439,9 @@
           <li class="md-nav__item">
   <a href="#update-branch-with-remote-master" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Update branch with remote master
-      
+      </span>
     </span>
   </a>
   
@@ -450,9 +450,9 @@
           <li class="md-nav__item">
   <a href="#update-feature-branch-with-remote" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Update [feature] branch with remote
-      
+      </span>
     </span>
   </a>
   
@@ -461,9 +461,9 @@
           <li class="md-nav__item">
   <a href="#rename-branch" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Rename branch
-      
+      </span>
     </span>
   </a>
   
@@ -472,9 +472,9 @@
           <li class="md-nav__item">
   <a href="#add-to-last-commit" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Add to last commit
-      
+      </span>
     </span>
   </a>
   
@@ -483,9 +483,9 @@
           <li class="md-nav__item">
   <a href="#modify-last-n-commits" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Modify last N commits
-      
+      </span>
     </span>
   </a>
   
@@ -494,9 +494,9 @@
           <li class="md-nav__item">
   <a href="#apply-commits-across-branches" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Apply commits across branches
-      
+      </span>
     </span>
   </a>
   
@@ -505,9 +505,9 @@
           <li class="md-nav__item">
   <a href="#trash-all-tracked-and-uncommitted-changes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Trash all tracked (and uncommitted) changes
-      
+      </span>
     </span>
   </a>
   
@@ -516,9 +516,9 @@
           <li class="md-nav__item">
   <a href="#trash-uncommitted-changes-for-a-single-tracked-file" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Trash uncommitted changes for a single tracked file
-      
+      </span>
     </span>
   </a>
   
@@ -527,9 +527,9 @@
           <li class="md-nav__item">
   <a href="#avoid-whitespace-issues" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Avoid whitespace issues
-      
+      </span>
     </span>
   </a>
   
@@ -538,9 +538,9 @@
           <li class="md-nav__item">
   <a href="#blaming" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Blaming
-      
+      </span>
     </span>
   </a>
   
@@ -554,9 +554,9 @@
         <li class="md-nav__item">
   <a href="#important-links-and-practices" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Important Links and Practices
-      
+      </span>
     </span>
   </a>
   
@@ -566,9 +566,9 @@
           <li class="md-nav__item">
   <a href="#use-gitflow" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Use gitflow
-      
+      </span>
     </span>
   </a>
   
@@ -577,9 +577,9 @@
           <li class="md-nav__item">
   <a href="#write-useful-commit-messages" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Write useful commit messages
-      
+      </span>
     </span>
   </a>
   
@@ -588,9 +588,9 @@
           <li class="md-nav__item">
   <a href="#consult-git-in-practice" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Consult git in practice
-      
+      </span>
     </span>
   </a>
   
@@ -599,9 +599,9 @@
           <li class="md-nav__item">
   <a href="#bookmark-git-flight-rules" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Bookmark git flight rules
-      
+      </span>
     </span>
   </a>
   
@@ -610,9 +610,9 @@
           <li class="md-nav__item">
   <a href="#read-documentation" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Read documentation
-      
+      </span>
     </span>
   </a>
   
@@ -621,9 +621,9 @@
           <li class="md-nav__item">
   <a href="#handling-multiple-git-identities" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Handling multiple git identities
-      
+      </span>
     </span>
   </a>
   
@@ -656,8 +656,7 @@
   <span class="md-ellipsis">
     
   
-    Javascript
-  
+  Javascript
 
     
   </span>
@@ -683,8 +682,7 @@
   <span class="md-ellipsis">
     
   
-    Jekyll
-  
+  Jekyll
 
     
   </span>
@@ -710,8 +708,7 @@
   <span class="md-ellipsis">
     
   
-    Mkdocs
-  
+  Mkdocs
 
     
   </span>
@@ -737,8 +734,7 @@
   <span class="md-ellipsis">
     
   
-    Poetry
-  
+  Poetry
 
     
   </span>
@@ -764,8 +760,7 @@
   <span class="md-ellipsis">
     
   
-    Python
-  
+  Python
 
     
   </span>
@@ -791,8 +786,7 @@
   <span class="md-ellipsis">
     
   
-    Ruby
-  
+  Ruby
 
     
   </span>
@@ -818,8 +812,7 @@
   <span class="md-ellipsis">
     
   
-    SQL
-  
+  SQL
 
     
   </span>
@@ -845,8 +838,7 @@
   <span class="md-ellipsis">
     
   
-    System76
-  
+  System76
 
     
   </span>
@@ -872,8 +864,7 @@
   <span class="md-ellipsis">
     
   
-    UV
-  
+  UV
 
     
   </span>
@@ -899,8 +890,7 @@
   <span class="md-ellipsis">
     
   
-    Windows
-  
+  Windows
 
     
   </span>
@@ -955,9 +945,9 @@
         <li class="md-nav__item">
   <a href="#terminology" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Terminology
-      
+      </span>
     </span>
   </a>
   
@@ -966,9 +956,9 @@
         <li class="md-nav__item">
   <a href="#commands" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Commands
-      
+      </span>
     </span>
   </a>
   
@@ -978,9 +968,9 @@
           <li class="md-nav__item">
   <a href="#set-up-ssh-key-for-use-with-ssh-git-auth" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Set up ssh key for use with ssh git auth
-      
+      </span>
     </span>
   </a>
   
@@ -989,9 +979,9 @@
           <li class="md-nav__item">
   <a href="#start-a-new-local-repo" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Start a new local repo
-      
+      </span>
     </span>
   </a>
   
@@ -1000,9 +990,9 @@
           <li class="md-nav__item">
   <a href="#pull-remote-repo-to-local-for-the-first-time" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Pull Remote Repo to Local (for the first time)
-      
+      </span>
     </span>
   </a>
   
@@ -1011,9 +1001,9 @@
           <li class="md-nav__item">
   <a href="#update-local-references-to-remotes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Update local references to remotes
-      
+      </span>
     </span>
   </a>
   
@@ -1022,9 +1012,9 @@
           <li class="md-nav__item">
   <a href="#start-new-branch" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Start new branch
-      
+      </span>
     </span>
   </a>
   
@@ -1033,9 +1023,9 @@
           <li class="md-nav__item">
   <a href="#view-all-locally-tracked-branches" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         View all locally tracked branches
-      
+      </span>
     </span>
   </a>
   
@@ -1044,9 +1034,9 @@
           <li class="md-nav__item">
   <a href="#change-branches" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Change branches
-      
+      </span>
     </span>
   </a>
   
@@ -1055,9 +1045,9 @@
           <li class="md-nav__item">
   <a href="#update-branch-with-remote-master" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Update branch with remote master
-      
+      </span>
     </span>
   </a>
   
@@ -1066,9 +1056,9 @@
           <li class="md-nav__item">
   <a href="#update-feature-branch-with-remote" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Update [feature] branch with remote
-      
+      </span>
     </span>
   </a>
   
@@ -1077,9 +1067,9 @@
           <li class="md-nav__item">
   <a href="#rename-branch" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Rename branch
-      
+      </span>
     </span>
   </a>
   
@@ -1088,9 +1078,9 @@
           <li class="md-nav__item">
   <a href="#add-to-last-commit" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Add to last commit
-      
+      </span>
     </span>
   </a>
   
@@ -1099,9 +1089,9 @@
           <li class="md-nav__item">
   <a href="#modify-last-n-commits" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Modify last N commits
-      
+      </span>
     </span>
   </a>
   
@@ -1110,9 +1100,9 @@
           <li class="md-nav__item">
   <a href="#apply-commits-across-branches" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Apply commits across branches
-      
+      </span>
     </span>
   </a>
   
@@ -1121,9 +1111,9 @@
           <li class="md-nav__item">
   <a href="#trash-all-tracked-and-uncommitted-changes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Trash all tracked (and uncommitted) changes
-      
+      </span>
     </span>
   </a>
   
@@ -1132,9 +1122,9 @@
           <li class="md-nav__item">
   <a href="#trash-uncommitted-changes-for-a-single-tracked-file" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Trash uncommitted changes for a single tracked file
-      
+      </span>
     </span>
   </a>
   
@@ -1143,9 +1133,9 @@
           <li class="md-nav__item">
   <a href="#avoid-whitespace-issues" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Avoid whitespace issues
-      
+      </span>
     </span>
   </a>
   
@@ -1154,9 +1144,9 @@
           <li class="md-nav__item">
   <a href="#blaming" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Blaming
-      
+      </span>
     </span>
   </a>
   
@@ -1170,9 +1160,9 @@
         <li class="md-nav__item">
   <a href="#important-links-and-practices" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Important Links and Practices
-      
+      </span>
     </span>
   </a>
   
@@ -1182,9 +1172,9 @@
           <li class="md-nav__item">
   <a href="#use-gitflow" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Use gitflow
-      
+      </span>
     </span>
   </a>
   
@@ -1193,9 +1183,9 @@
           <li class="md-nav__item">
   <a href="#write-useful-commit-messages" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Write useful commit messages
-      
+      </span>
     </span>
   </a>
   
@@ -1204,9 +1194,9 @@
           <li class="md-nav__item">
   <a href="#consult-git-in-practice" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Consult git in practice
-      
+      </span>
     </span>
   </a>
   
@@ -1215,9 +1205,9 @@
           <li class="md-nav__item">
   <a href="#bookmark-git-flight-rules" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Bookmark git flight rules
-      
+      </span>
     </span>
   </a>
   
@@ -1226,9 +1216,9 @@
           <li class="md-nav__item">
   <a href="#read-documentation" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Read documentation
-      
+      </span>
     </span>
   </a>
   
@@ -1237,9 +1227,9 @@
           <li class="md-nav__item">
   <a href="#handling-multiple-git-identities" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Handling multiple git identities
-      
+      </span>
     </span>
   </a>
   
@@ -1262,8 +1252,10 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
+
   
   
 
@@ -1338,9 +1330,9 @@
 <hr />
 <h2 id="commands">Commands<a class="headerlink" href="#commands" title="Permanent link">&para;</a></h2>
 <h3 id="set-up-ssh-key-for-use-with-ssh-git-auth">Set up ssh key for use with ssh git auth<a class="headerlink" href="#set-up-ssh-key-for-use-with-ssh-git-auth" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>ssh-keygen<span class="w"> </span>-t<span class="w"> </span>rsa<span class="w"> </span>-b<span class="w"> </span><span class="m">4096</span><span class="w"> </span>-C<span class="w"> </span><span class="s2">&quot;yourEmail@domain.com&quot;</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>ssh-keygen<span class="w"> </span>-t<span class="w"> </span>rsa<span class="w"> </span>-b<span class="w"> </span><span class="m">4096</span><span class="w"> </span>-C<span class="w"> </span><span class="s2">"yourEmail@domain.com"</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="c1"># provide optional passphrase</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nb">eval</span><span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span>ssh-agent<span class="w"> </span>-s<span class="k">)</span><span class="s2">&quot;</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nb">eval</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span>ssh-agent<span class="w"> </span>-s<span class="k">)</span><span class="s2">"</span>
 <a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>ssh-add<span class="w"> </span>-K<span class="w"> </span>~/.ssh/id_rsa
 <a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
 <a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="c1"># copy public key to scm provider</span>
@@ -1367,7 +1359,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>git<span class="w"> </span>fetch<span class="w"> </span>origin
 </code></pre></div>
 <h3 id="start-new-branch">Start new branch<a class="headerlink" href="#start-new-branch" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1"># create and checkout a new branch &quot;feature/my-feature&quot; based off local master</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1"># create and checkout a new branch "feature/my-feature" based off local master</span>
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>git<span class="w"> </span>checkout<span class="w"> </span>-b<span class="w"> </span>feature/my-feature<span class="w"> </span>master
 </code></pre></div>
 <h3 id="view-all-locally-tracked-branches">View all locally tracked branches<a class="headerlink" href="#view-all-locally-tracked-branches" title="Permanent link">&para;</a></h3>
@@ -1413,7 +1405,7 @@
 <a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>&lt;branch&gt;<span class="w"> </span>--force
 </code></pre></div>
 <h3 id="modify-last-n-commits">Modify last N commits<a class="headerlink" href="#modify-last-n-commits" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1"># let&#39;s say you want to change the order or quantity of commits</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1"># let's say you want to change the order or quantity of commits</span>
 <a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="c1">#  ranging from the most recent to 7 commits ago</span>
 <a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>git<span class="w"> </span>rebase<span class="w"> </span>-i<span class="w"> </span>HEAD~7
 <a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>
@@ -1525,7 +1517,7 @@ pattern such as <a href="https://garrit.xyz/posts/2023-10-13-organizing-multiple
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -1533,10 +1525,15 @@ pattern such as <a href="https://garrit.xyz/posts/2023-10-13-organizing-multiple
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":[],"search":"../assets/javascripts/workers/search.e2d2d235.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":[],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
-      <script src="../assets/javascripts/bundle.91a19a9e.min.js"></script>
+      <script src="../assets/javascripts/bundle.3509a7a6.min.js"></script>
+      
       
     
   </body>
